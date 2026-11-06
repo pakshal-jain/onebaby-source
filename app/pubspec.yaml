@@ -1,0 +1,84 @@
+name: onebaby
+description: One Baby - AI baby cry analyzer & tracker for new parents
+publish_to: 'none'
+version: 1.0.2+13
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  go_router: ^14.0.0
+
+  flutter_riverpod: ^2.5.1
+
+  dio: ^5.4.3
+
+  shared_preferences: ^2.2.3
+
+  in_app_purchase: ^3.2.0
+
+  flutter_sound: ^9.2.13
+
+  audioplayers: ^6.1.0
+
+  flutter_local_notifications: ^17.2.2
+
+  timezone: ^0.9.4
+
+  image_picker: ^1.1.2
+
+  image: ^4.2.0
+
+  file_picker: ^8.1.2
+
+  flutter_svg: ^2.0.10+1
+
+  permission_handler: ^11.3.1
+
+  fl_chart: ^0.68.0
+  shimmer: ^3.0.0
+  intl: 0.20.2
+  url_launcher: ^6.3.0
+
+  cupertino_icons: ^1.0.8
+
+  uuid: ^4.4.2
+  path_provider: ^2.1.4
+  package_info_plus: ^8.0.2
+  connectivity_plus: ^6.0.5
+  flutter_secure_storage: ^9.2.2
+  jwt_decoder: ^2.0.1
+  collection: ^1.18.0
+
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon_onebaby.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "assets/images/app_icon_onebaby_bg.png"
+  adaptive_icon_foreground: "assets/images/app_icon_onebaby_fg.png"
+  remove_alpha_ios: true
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/data/
+    - assets/images/
+    - assets/images/designer/
+    - assets/sounds/
+    - assets/sounds/29audios/
